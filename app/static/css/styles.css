@@ -1,19 +1,52 @@
+/* --- СВІТЛА ТЕМА (Стандартна) --- */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
     padding-top: 20px;
+    background-color: #ffffff;
+    color: #212529; /* Чорний текст */
+    transition: background-color 0.3s, color 0.3s;
 }
-.container {
-    max-width: 900px; /* Обмеження ширини контенту */
+
+.card {
+    background-color: #ffffff;
+    color: #212529;
 }
-/* Стилі для фото профілю */
+
+/* Фото профілю */
 .profile-photo {
     border: 5px solid #fff;
     box-shadow: 0 0 10px rgba(0,0,0,0.2);
     object-fit: cover;
 }
-/* Стилі для секцій */
-section {
-    padding: 20px 0;
-    border-bottom: 1px solid #ddd;
+
+/* --- ТЕМНА ТЕМА (Активується класом .bg-dark) --- */
+body.bg-dark {
+    background-color: #212529 !important;
+    color: #f8f9fa !important; /* Білий текст */
+}
+
+/* Темні картки */
+body.bg-dark .card {
+    background-color: #343a40 !important;
+    border-color: #454d55;
+    color: #f8f9fa !important;
+}
+
+/* Посилання в темній темі (світло-сині) */
+body.bg-dark a {
+    color: #6ea8fe;
+}
+body.bg-dark a:hover {
+    color: #8bb9fe;
+}
+
+/* Таблиці в темній темі */
+body.bg-dark .table {
+    color: #f8f9fa;
+    border-color: #454d55;
+}
+
+/* Заголовки карток і лейбли форм */
+body.bg-dark .card-header,
+body.bg-dark label {
+    color: #f8f9fa !important;
 }

@@ -2,11 +2,11 @@
 
 {% block content %}
 <h2>Список товарів</h2>
-<ul>
+<div class="list-group">
 {% for product in products %}
-    <li>
-        <a href="{{ url_for('products.product_detail', product_id=product.id) }}">{{ product.name }}</a>
-    </li>
+    <a href="{{ url_for('products.product_detail', product_id=product.id) }}" class="list-group-item list-group-item-action">
+        {{ product.name }}
+    </a>
 {% endfor %}
-</ul>
+</div>
 {% endblock %}
